@@ -30,9 +30,9 @@ Key features are 3D magnetic sensing with a very low power consumption during op
 
 ## Example with XMC 2Go
 
-The Shield2Go form factor of the Shield2Go evaluation board is directly compatible with the XMC 2Go board
+The Shield2Go form factor of the Shield2Go evaluation board is directly compatible with the [XMC2Go](https://www.infineon.com/cms/de/product/evaluation-boards/kit_xmc_2go_xmc1100_v1/) board
 
-* Stack the TLV493D-A1B6 3DSense Shield2Go board on top of the XMC 2Go as shown in the picture
+* Stack the TLV493D-A1B6 3DSense Shield2Go board on top of the [XMC2Go](https://www.infineon.com/cms/de/product/evaluation-boards/kit_xmc_2go_xmc1100_v1/) as shown in the picture
 * The additional pin on the left-top side (designated with NC) is left floating
 * Using the [XMC-for-Arduino](https://github.com/Infineon/XMC-for-Arduino) Arduino integration, the Arduino library for the TLV493D-A1B6 can be directly used
 
