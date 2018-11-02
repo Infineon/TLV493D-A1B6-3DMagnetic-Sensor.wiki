@@ -28,7 +28,7 @@ Key features are 3D magnetic sensing with a very low power consumption during op
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Schematic_TLV493D_A1B6_Shield2Go.png?raw=true" width=900>
 
-## Example with XMC 2Go
+## Example with XMC2Go
 
 The Shield2Go form factor of the Shield2Go evaluation board is directly compatible with the [XMC2Go](https://www.infineon.com/cms/de/product/evaluation-boards/kit_xmc_2go_xmc1100_v1/) board
 
