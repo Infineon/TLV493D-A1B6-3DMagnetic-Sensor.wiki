@@ -9,7 +9,7 @@ Key features are 3D magnetic sensing with a very low power consumption during op
 
 * Link to [Datasheet](https://www.infineon.com/dgdl/Infineon-TLV493D-A1B6-DS-v01_00-EN.pdf?fileId=5546d462525dbac40152a6b85c760e80)
 * Link to [User Manual](https://www.infineon.com/dgdl/Infineon-TLV493D-A1B6_3DMagnetic-UM-v01_03-EN.pdf?fileId=5546d46261d5e6820161e75721903ddd)
-* Link to [Product Page](https://www.infineon.com/cms/de/product/sensor/magnetic-position-sensor/3d-magnetic-sensor/tlv493d-a1b6/)
+* Link to [Product Page](https://www.infineon.com/cms/en/product/sensor/magnetic-sensors/magnetic-position-sensors/3d-magnetics/tlv493d-a1b6/)
 
 ## Additional Information
 * Supply voltage is typ. 3.3 V, please refer to the TLV493D-A1B6 datasheet for more details about maximum ratings
